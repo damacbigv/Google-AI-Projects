@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>3D Tic-Tac-Toe | Monochrome</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>3D TIC<span>TAC</span>TOE</h1>
+            <div id="turn-indicator">X'S TURN</div>
+        </header>
+
+        <main id="game-scene">
+            <div id="board-container">
+                <!-- Level 2 (Top) -->
+                <div class="level" data-level="2">
+                    <div class="label">LEVEL 3</div>
+                    <div class="grid">
+                        <div class="cell" data-index="18"></div><div class="cell" data-index="19"></div><div class="cell" data-index="20"></div>
+                        <div class="cell" data-index="21"></div><div class="cell" data-index="22"></div><div class="cell" data-index="23"></div>
+                        <div class="cell" data-index="24"></div><div class="cell" data-index="25"></div><div class="cell" data-index="26"></div>
+                    </div>
+                </div>
+                <!-- Level 1 (Middle) -->
+                <div class="level" data-level="1">
+                    <div class="label">LEVEL 2</div>
+                    <div class="grid">
+                        <div class="cell" data-index="9"></div><div class="cell" data-index="10"></div><div class="cell" data-index="11"></div>
+                        <div class="cell" data-index="12"></div><div class="cell" data-index="13"></div><div class="cell" data-index="14"></div>
+                        <div class="cell" data-index="15"></div><div class="cell" data-index="16"></div><div class="cell" data-index="17"></div>
+                    </div>
+                </div>
+                <!-- Level 0 (Bottom) -->
+                <div class="level" data-level="0">
+                    <div class="label">LEVEL 1</div>
+                    <div class="grid">
+                        <div class="cell" data-index="0"></div><div class="cell" data-index="1"></div><div class="cell" data-index="2"></div>
+                        <div class="cell" data-index="3"></div><div class="cell" data-index="4"></div><div class="cell" data-index="5"></div>
+                        <div class="cell" data-index="6"></div><div class="cell" data-index="7"></div><div class="cell" data-index="8"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="controls">
+                <div class="control-label">VERTICAL SPACING</div>
+                <input type="range" id="spacing-slider" min="100" max="400" value="200">
+            </div>
+            <button id="reset-btn">RESET GAME</button>
+        </footer>
+
+        <div id="win-overlay" class="hidden">
+            <div class="win-content">
+                <h2 id="win-message">X WINS!</h2>
+                <button onclick="resetGame()">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
